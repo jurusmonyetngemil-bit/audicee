@@ -1,0 +1,15 @@
+# Secrets & runtime state
+.auth_secret
+.env
+.env.*
+
+# User audio sessions & local cloud storage
+sessions/
+cloud-home/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
